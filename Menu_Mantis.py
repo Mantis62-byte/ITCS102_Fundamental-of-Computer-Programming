@@ -233,7 +233,7 @@ def functions_menu():
 def main_menu():
     while True:
         clear()
-        print("=== PYTHON MENU ===")
+        print("=== MAIN MENU ===")
         print("1. Variables")
         print("2. Operators")
         print("3. Conditionals")
